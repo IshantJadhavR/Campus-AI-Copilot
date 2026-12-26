@@ -1,0 +1,13 @@
+venv/
+.venv/
+env/
+.env
+.git/
+**/__pycache__/
+*.pyc
+data/processed/
+data/uploads/
+data/campus_app.db
+eval/results/
+.vscode/
+.idea/

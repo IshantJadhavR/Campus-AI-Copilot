@@ -1,0 +1,19 @@
+# Streamlit's own base theme. The portal draws its own light/dark themes on
+# top (ui/theme.py, toggle in the top-right corner), so keep this on "light".
+[theme]
+base = "light"
+primaryColor = "#4f46e5"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+maxUploadSize = 25
+# Don't scan installed libraries for code changes. Scanning `transformers`
+# prints hundreds of harmless "No module named 'torchvision'" errors and
+# slows the app down. (Restart the app after editing code instead.)
+fileWatcherType = "none"
+

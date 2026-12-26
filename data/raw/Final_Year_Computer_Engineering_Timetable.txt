@@ -1,0 +1,119 @@
+TIMETABLE - FINAL YEAR COMPUTER ENGINEERING - SEMESTER VII
+Effective from: 06 July 2026
+
+Institution: Sanjivani Rural Education Society's Sanjivani College of Engineering, Kopargaon
+Department: Computer Engineering Department
+Class: BTech - A COMPUTER (Version-1, Sem-I, Academic Year 2026-27)
+
+================================================================================
+MONDAY
+================================================================================
+09:50-10:45  Natural Language Processing (NLP)       Celebal Lab      Dr. A. S. Bodhe
+10:45-11:40  AIoT & Smart Industrial Systems (AIoT)   Room 208         Prof. Dr. A. B. Pawar
+11:40-12:35  Professional Elective-III Laboratory:
+             - Batch B1: Advanced Data Science Lab (ADSL)       | SAS                 | NW Lab
+             - Batch B1: Agentic AI & LLM System Lab (AAILLML)  | Dr. A. V. Brahmane  | SL-I Lab
+             - Batch B1: Agentic AI & LLM System Lab (AAILLML)  | Dr. T. Bhaskar      | HPC Lab
+12:35-01:15  Cryptography & Cyber Security (CCS)     Room 208         Prof. M. Agrawal
+01:15-02:10  LUNCH BREAK
+02:10-03:05  BTech Major Project                     Room 208 / CL-I / Celebal Lab / CL-II
+03:05-03:25  SHORT RECESS
+03:25-05:15  Laboratory / Library Session:
+             - Batch AB2: Internal Library Session
+             - Batch AB3: Cyber Security Lab (CCL)              | Prof. M. Agrawal    | SL-I / LLab
+             - Batch AB1: Natural Language Processing Lab (NLPL) | Dr. A. S. Bodhe     | Project Lab
+             * Elective Lectures (Parallel):
+               - PE-III: Advanced Data Science                  | Prof. S. A. Shivarkar | CL-I
+               - PE-III: Agentic AI & LLM                       | Dr. A. V. Brahmane    | Virtusa Lab
+               - PE-III: Agentic AI & LLM                       | Dr. T. Bhaskar        | CL-II
+05:15-06:10  Student Teacher Interaction
+06:10-07:05  BTech Honors - AI & ML                  Celebal Lab      Prof. B. B. K.
+
+================================================================================
+TUESDAY
+================================================================================
+02:10-03:05  Project Management (PM)                 Room 222         Prof. P. M. Dhanrao
+03:05-03:25  SHORT RECESS
+03:25-04:20  AIoT & Smart Industrial Systems (AIoT)   Room 222         Prof. Dr. A. B. Pawar
+04:20-06:10  Laboratory / Library Session:
+             - Batch AB1: Cyber Security Lab (CCL)              | Prof. M. Agrawal    | Unix / ADT Lab
+             - Batch AB2: Natural Language Processing Lab (NLPL) | Dr. A. S. Bodhe     | HPC Lab
+             - Batch AB3: Internal Library Session
+06:10-07:05  BTech Honors - AI & ML                  Celebal Lab      Prof. B. B. K.
+
+================================================================================
+WEDNESDAY
+================================================================================
+09:50-10:45  Cryptography & Cyber Security (CCS)     CL-II            Prof. M. Agrawal
+10:45-11:40  Applied Algorithms (AA)                 CL-II            Dr. H. E. Khodake
+11:40-12:35  Professional Elective-III Laboratory:
+             - Batch B2: Advanced Data Science Lab (ADSL)       | Prof. S. A. Shivarkar | PGL Lab
+             - Batch B2: Agentic AI & LLM System Lab (AAILLML)  | Dr. A. V. Brahmane    | Project Lab
+             - Batch B2: Agentic AI & LLM System Lab (AAILLML)  | Dr. T. Bhaskar        | HPC Lab
+12:35-01:15  Laboratory / Library Session:
+             - Batch AB1: Internal Library Session
+             - Batch AB2: Cyber Security Lab (CCL)              | Dr. A. S. Bodhe     | ADTL Lab
+             - Batch AB3: Natural Language Processing Lab (NLPL) | Dr. B. J. Dange     | HPC Lab
+01:15-02:10  LUNCH BREAK
+02:10-03:05  AIoT & Smart Industrial Systems (AIoT)   CL-I             Prof. Dr. A. B. Pawar
+03:05-03:25  SHORT RECESS
+03:25-05:15  BTech Major Project:
+             - Batch B2: BTech Project | HPC Lab
+             - Batch B3: BTech Project | PG Lab
+             - Batch B4: BTech Project | SL Lab
+
+================================================================================
+THURSDAY
+================================================================================
+09:50-10:45  Natural Language Processing (NLP)       Celebal Lab      Dr. A. S. Bodhe
+10:45-11:40  AIoT & Smart Industrial Systems (AIoT)   CL-II            Prof. Dr. A. B. Pawar
+11:40-12:35  Applied Algorithms (AA)                 CL-II            Dr. H. E. Khodake
+01:15-02:10  LUNCH BREAK
+03:25-05:15  BTech Major Project:
+             - Batch B1: BTech Project | Project Lab
+             - Batch B2: BTech Project | HPC Lab
+             - Batch B3: BTech Project | PG Lab
+             - Batch B4: BTech Project | SL Lab
+06:10-07:05  BTech Honors - AI & ML                  CL-I             Prof. B. B. K.
+
+================================================================================
+FRIDAY
+================================================================================
+09:50-10:45  Mentor Meeting
+10:45-11:40  Project Management (PM)                 CL-I             Prof. P. M. Dhanrao
+11:40-12:35  Cryptography & Cyber Security (CCS)     CL-I             Prof. M. Agrawal
+12:35-01:15  Natural Language Processing (NLP)       CL-I             Dr. A. S. Bodhe
+01:15-02:10  LUNCH BREAK
+02:10-03:05  Professional Elective-III Lectures:
+             - PE-III: Advanced Data Science                  | Prof. S. A. Shivarkar | CL-I
+             - PE-III: Agentic AI & LLM                       | Dr. A. V. Brahmane    | Room 222
+             - PE-III: Agentic AI & LLM                       | Dr. T. Bhaskar        | Celebal Lab
+03:25-05:15  BTech Honors - AI & ML                  Room 208         Prof. B. B. K.
+
+================================================================================
+COURSE REFERENCE INDEX
+================================================================================
+
+LECTURE COURSES:
+--------------------------------------------------------------------------------
+Course Code  | Course Name                            | Faculty Name
+--------------------------------------------------------------------------------
+PCCO401      | Cryptography & Cyber Security (CCS)     | Prof. M. Agrawal
+PCCO403      | Natural Language Processing (NLP)      | Dr. A. S. Bodhe
+PCO405       | Applied Algorithms (AA)                | Dr. H. E. Khodake
+MDC0421      | AIoT & Smart Industrial Systems (AIoT)  | Prof. Dr. A. B. Pawar
+EEC0441      | Project Management (PM)                | Prof. P. M. Dhanrao
+PCCO411-A    | Integrated Cyber Defence (ICD)         | TBD
+PCCO411-B    | PE-III: Advanced Data Science (ADS)    | Prof. S. A. Shivarkar
+PCCO405-C    | PE-III: Agentic AI & LLM System        | Dr. A. V. Brahmane / Dr. T. Bhaskar
+--------------------------------------------------------------------------------
+
+LABORATORY COURSES:
+--------------------------------------------------------------------------------
+Course Code  | Laboratory Name                        | Faculty & Lab Mapping
+--------------------------------------------------------------------------------
+PCCO402      | Cryptography & Cyber Security Lab      | Dr. A. S. Bodhe / Prof. M. Agrawal
+             |                                        | (PG / UNIX / ADT Lab)
+PCCO404      | Natural Language Processing Lab        | Dr. A. S. Bodhe (NLP Lab) /
+             |                                        | Dr. B. J. Dange (HPC Lab)
+--------------------------------------------------------------------------------

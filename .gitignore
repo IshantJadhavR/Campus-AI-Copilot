@@ -1,0 +1,31 @@
+# Virtual Environment (avoids uploading huge library folders)
+venv/
+ENV/
+env/
+
+# API keys and environment variables (avoids exposing credentials)
+.env
+.env.local
+
+# Python caches and compiler outputs
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Streamlit config and runtime state
+.streamlit/secrets.toml
+
+# Local databases, uploads and processed search indexes
+data/processed/
+data/uploads/
+data/campus_app.db
+eval/results/traces.jsonl
+eval/results/*.csv
+
+# IDE / Editor folders
+.vscode/
+.idea/
+.gemini/

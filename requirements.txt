@@ -1,0 +1,30 @@
+# --- Core: UI + LLM gateway ---
+streamlit>=1.40
+litellm>=1.40
+python-dotenv>=1.0
+pandas>=2.2
+
+# --- RAG: document loading, embeddings, vector store ---
+chromadb>=0.5
+pypdf>=4.2
+python-docx>=1.1
+sentence-transformers>=3.0
+scikit-learn>=1.4
+langchain>=0.2
+langchain-community>=0.2
+faiss-cpu>=1.8
+tiktoken>=0.7
+
+# --- Tool use: mock ERP API ---
+fastapi>=0.111
+uvicorn>=0.30
+requests>=2.32
+python-multipart>=0.0.9
+
+# --- Observability & evaluation ---
+langfuse>=3.0
+
+# --- App database, accounts (PostgreSQL; SQLite fallback built in) ---
+sqlalchemy>=2.0
+psycopg[binary]>=3.2
+bcrypt>=4.2
